@@ -32,7 +32,7 @@ I am a software engineer dedicated to building **intelligent creative tools** th
 | :--- | :--- | :--- |
 | **[VibeMatch AI](https://github.com/peiyan0/VibeMatch-AI)** | Intelligent music matchmaker analyzing video mood, tempo, and semantics with CLIP to find monetization-safe CC0 tracks. | `Python` `Streamlit` `CLIP` `OpenCV` |
 | **[StopFrame](https://github.com/peiyan0/StopFrame)** | Browser-based studio instantly converting standard video into professional stop-motion animation using client-side HTML5 Canvas. | `React` `Vite` `Framer Motion` `Canvas` |
-| **[CVD Vision AI](https://portfolio-peiyan.vercel.app/projects/cvd-accessibility-platform)** | AI accessibility platform with personalized calibration, semantic color remapping, and WCAG auditing for Color Vision Deficiency. | `React` `FastAPI` `TensorFlow.js` `OpenCV` |
+| **[ChromaShift](https://github.com/peiyan0/ChromaShift)** | AI accessibility platform with personalized calibration, semantic color remapping, and WCAG auditing for Color Vision Deficiency. | `React` `FastAPI` `TensorFlow.js` `OpenCV` |
 | **[Statistics Toolkit](https://github.com/peiyan0/ai-stats-toolkit)** | Professional predictive analytics suite featuring automated assumption audits and an Ollama-powered local hybrid RAG engine. | `Python` `Flask` `Ollama` `Scikit-Learn` |
 | **[AI Text Summarizer](https://github.com/peiyan0/python-text-summarizer)** | Advanced NLP web application for real-time article summarization with adjustable length and ROUGE performance metrics. | `Python` `Streamlit` `Hugging Face` `PyTorch` |
 
