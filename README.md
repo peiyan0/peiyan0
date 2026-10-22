@@ -2,8 +2,9 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=14,19,20,21,24,25&height=250&section=header&text=Hello,%20I'm%20Peiyan!&fontSize=70&animation=fadeIn&fontAlignY=35&desc=Developer%20%7C%20Open%20Source%20Enthusiast%20%7C%20Builder&descAlignY=55&descAlign=50" alt="Header" />
   
   <br />
-
-  [![Top Langs](https://github-readme-stats-woad-six-52.vercel.app/api/top-langs/?username=peiyan0&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
+  
+  [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=peiyan0&rank_icon=github&show_icons=true&include_all_commits=true&theme=tokyonight)](https://github-stats-extended.vercel.app/api?username=peiyan0&rank_icon=github&show_icons=true&include_all_commits=true&theme=tokyonight)
+  [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=peiyan0&layout=compact&langs_count=6&theme=tokyonight)](https://github-stats-extended.vercel.app/api/top-langs?username=peiyan0&layout=compact&langs_count=6&theme=tokyonight)
   
   <br />
   
