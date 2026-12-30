@@ -1,0 +1,119 @@
+<svg width="1200" height="280" viewBox="0 0 1200 280" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Peiyan How — Cloud Engineering, Solution Architecture &amp; Applied AI">
+  <defs>
+    <!-- Deep obsidian Linear/Vercel base -->
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070A12"/>
+      <stop offset="50%" stop-color="#0A0F1C"/>
+      <stop offset="100%" stop-color="#0D111D"/>
+    </linearGradient>
+
+    <!-- Subtle top-edge horizon sheen -->
+    <linearGradient id="topSheen" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="65%" stop-color="#818CF8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Ambient mesh glows -->
+    <radialGradient id="meshA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 20) rotate(18) scale(460 210)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="meshB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 250) rotate(-14) scale(420 220)">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Display name subtle metallic gradient -->
+    <linearGradient id="titleGrad" x1="64" y1="90" x2="460" y2="165" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="70%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+
+    <!-- Fine dot matrix (modern alternative to heavy grid lines) -->
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.9" fill="#94A3B8" fill-opacity="0.16"/>
+    </pattern>
+
+    <!-- Glassmorphic bento card gradient -->
+    <linearGradient id="cardBg" x1="760" y1="42" x2="1136" y2="238" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.015"/>
+    </linearGradient>
+    <linearGradient id="cardBorder" x1="760" y1="42" x2="1136" y2="238" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.28"/>
+    </linearGradient>
+
+    <!-- Accent underline -->
+    <linearGradient id="underline" x1="64" y1="0" x2="310" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base container -->
+  <rect width="1200" height="280" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="280" rx="18" fill="url(#dots)"/>
+  <rect width="1200" height="280" rx="18" fill="url(#meshA)"/>
+  <rect width="1200" height="280" rx="18" fill="url(#meshB)"/>
+
+  <!-- Hairline outer border + top horizon sheen -->
+  <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="17.25" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1.5"/>
+  <rect x="140" y="0" width="920" height="1.5" fill="url(#topSheen)"/>
+
+  <!-- Top-left monospace eyebrow -->
+  <g transform="translate(64, 52)">
+    <circle cx="5" cy="5" r="4" fill="#34D399">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="18" y="9" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="1.4">
+      AWS  /  SOLUTION ARCHITECTURE  /  APPLIED AI
+    </text>
+  </g>
+
+  <!-- Oversized editorial display title -->
+  <text x="64" y="148" fill="url(#titleGrad)" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="68" font-weight="700" letter-spacing="-2.2">
+    Peiyan How
+  </text>
+
+  <!-- Crisp gradient rule -->
+  <rect x="64" y="166" width="246" height="2.5" rx="1.25" fill="url(#underline)"/>
+
+  <!-- Concise value proposition -->
+  <text x="64" y="204" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="500" letter-spacing="-0.2">
+    Building cost-aware, resilient, and verifiable AI systems.
+  </text>
+  <text x="64" y="232" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="400">
+    github.com/peiyan0  ·  peiyan.vercel.app
+  </text>
+
+  <!-- Right-side glassmorphic bento metrics card -->
+  <g>
+    <rect x="760" y="42" width="376" height="196" rx="14" fill="url(#cardBg)" stroke="url(#cardBorder)" stroke-width="1.2"/>
+
+    <!-- Card header bar -->
+    <text x="784" y="72" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2">
+      VERIFIED SYSTEM HIGHLIGHTS
+    </text>
+    <circle cx="1110" cy="68" r="3" fill="#38BDF8" fill-opacity="0.75"/>
+    <line x1="784" y1="86" x2="1112" y2="86" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1"/>
+
+    <!-- Row 1: AWS / FinOps -->
+    <text x="784" y="118" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12" font-weight="500">AWS p95 Latency (MAC5013)</text>
+    <text x="1112" y="118" text-anchor="end" fill="#38BDF8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13.5" font-weight="700">3.69 ms  (-99.86%)</text>
+
+    <!-- Row 2: Verifiable AI -->
+    <line x1="784" y1="136" x2="1112" y2="136" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1"/>
+    <text x="784" y="164" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12" font-weight="500">DP2U Retain Utility (TOFU)</text>
+    <text x="1112" y="164" text-anchor="end" fill="#A5B4FC" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13.5" font-weight="700">1.000 F1  ·  64% time</text>
+
+    <!-- Row 3: ChromaShift -->
+    <line x1="784" y1="182" x2="1112" y2="182" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1"/>
+    <text x="784" y="210" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12" font-weight="500">ChromaShift Study (n = 26)</text>
+    <text x="1112" y="210" text-anchor="end" fill="#34D399" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13.5" font-weight="700">95.0% acc  ·  4.21 SUS</text>
+  </g>
+</svg>

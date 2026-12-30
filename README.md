@@ -1,98 +1,106 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=14,19,20,21,24,25&height=250&section=header&text=Hello,%20I'm%20Peiyan!&fontSize=70&animation=fadeIn&fontAlignY=35&desc=Developer%20%7C%20Open%20Source%20Enthusiast%20%7C%20Builder&descAlignY=55&descAlign=50" alt="Header" />
-  
-  <br />
-  
-  [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=peiyan0&rank_icon=github&show_icons=true&include_all_commits=true&theme=tokyonight)](https://github-stats-extended.vercel.app/api?username=peiyan0&rank_icon=github&show_icons=true&include_all_commits=true&theme=tokyonight)
-  [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=peiyan0&layout=compact&langs_count=6&theme=tokyonight)](https://github-stats-extended.vercel.app/api/top-langs?username=peiyan0&layout=compact&langs_count=6&theme=tokyonight)
-  
-  <br />
-  
-  [![Visitor Count](https://visitor-badge.laobi.icu/badge?page_id=peiyan0.peiyan0)](https://github.com/peiyan0)
+  <img src="./header.svg" alt="Peiyan How — Cloud Engineering, Solution Architecture & Applied AI" width="100%" />
+
+  <br /><br />
+
+  <a href="https://peiyan.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=flat-square&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
+  </a>
+  <a href="https://linkedin.com/in/howpeiyan">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/peiyan0?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-1E293B?style=flat-square&logo=github&logoColor=F8FAFC" alt="Repositories" />
+  </a>
 </div>
 
 ---
 
-### 👨‍💻 About Me
+### Core Architecture Focus
 
-I am a software engineer dedicated to building **intelligent creative tools** that empower users through technology. My work bridges the gap between complex AI/Computer Vision research and high-performance, browser-based cinematic experiences. I specialize in the **TypeScript** and **Python** ecosystems, focusing on scalable architectures that deliver seamless user experiences.
-
-- 🔭 **Currently working on**: Advancing AI-driven video analysis and browser-based cinematic studios.
-- 🌱 **Learning**: Deep dive into LLM orchestration and real-time media processing pipelines.
-- 👯 **Looking to collaborate on**: Open-source AI tools and innovative frontend animation libraries.
-- 💬 **Ask me about**: Computer Vision in the browser, React performance, or building monetization-safe AI apps.
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>☁️ Cloud &amp; AWS Infrastructure</h4>
+      <p>Multi-tier VPC design (public/private/DB subnets), EC2 with IMDSv2 &amp; KMS gp3, ALB, Auto Scaling Groups, RDS MySQL (PITR/snapshots), Secrets Manager, SSM Session Manager, S3 lifecycle, CloudWatch, and CloudFormation IaC.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h4>🏗️ Solution Architecture &amp; FinOps</h4>
+      <p>Architecture Decision Records (ADRs), cost-constrained design, unit economics modeling, root-cause latency tuning, DBMS query optimization, and compliance-aligned architectures (Malaysia PDPA Act A1727).</p>
+    </td>
+    <td width="33%" valign="top">
+      <h4>🧠 Applied AI &amp; Trust</h4>
+      <p>Differentially private LLM unlearning &amp; auditing, local hybrid RAG (Ollama), multimodal computer vision (CLIP, YOLO, ONNX), NLP summarization, and WCAG 2.2 AA accessible AI interfaces.</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 🚀 Featured Projects
+### System Architecture Snapshot
 
-<div align="center">
+```mermaid
+flowchart LR
+  subgraph Edge["Edge & Web Layer"]
+    UI["React / TypeScript / Canvas"]
+  end
+  subgraph Cloud["AWS Cloud & API Layer"]
+    ALB["ALB & Auto Scaling"]
+    API["FastAPI / Flask / PHP-FPM"]
+    IaC["CloudFormation & FinOps"]
+  end
+  subgraph AI["AI & Data Layer"]
+    INF["PyTorch / ONNX / CLIP / Ollama"]
+    DB["RDS MySQL / MongoDB / APCu"]
+  end
+  subgraph Gov["Governance & Compliance"]
+    SEC["Secrets Manager · SSM · KMS"]
+    VER["DP Unlearning · Ed25519 · PDPA"]
+  end
 
-| Project | Description | Tech Stack |
+  UI --> ALB --> API --> INF
+  API --> DB
+  Cloud -.-> SEC
+  AI -.-> VER
+  IaC -.-> Cloud
+```
+
+---
+
+### Featured Systems & Latest Repositories
+
+| Project | Architecture & Engineering Highlights | Impact / Stack |
 | :--- | :--- | :--- |
-| **[VibeMatch AI](https://github.com/peiyan0/VibeMatch-AI)** | Intelligent music matchmaker analyzing video mood, tempo, and semantics with CLIP to find monetization-safe CC0 tracks. | `Python` `Streamlit` `CLIP` `OpenCV` |
-| **[StopFrame](https://github.com/peiyan0/StopFrame)** | Browser-based studio instantly converting standard video into professional stop-motion animation using client-side HTML5 Canvas. | `React` `Vite` `Framer Motion` `Canvas` |
-| **[ChromaShift](https://github.com/peiyan0/ChromaShift)** | AI accessibility platform with personalized calibration, semantic color remapping, and WCAG auditing for Color Vision Deficiency. | `React` `FastAPI` `TensorFlow.js` `OpenCV` |
-| **[Statistics Toolkit](https://github.com/peiyan0/ai-stats-toolkit)** | Professional predictive analytics suite featuring automated assumption audits and an Ollama-powered local hybrid RAG engine. | `Python` `Flask` `Ollama` `Scikit-Learn` |
-| **[AI Text Summarizer](https://github.com/peiyan0/python-text-summarizer)** | Advanced NLP web application for real-time article summarization with adjustable length and ROUGE performance metrics. | `Python` `Streamlit` `Hugging Face` `PyTorch` |
+| **[AWS Cloud Architecture Optimization](https://github.com/peiyan0/MAC5013-FinalProject)** | Production-minded multi-tier **AWS** architecture under a strict **\$125/mo budget cap**. Diagnosed baseline collapse (IMDSv2/Secrets Manager/RDS per-request calls) and codified the revised tier in **CloudFormation** (`CREATE_COMPLETE` in 33s) with ADRs, unit economics (`$0.00421/1k` normal, `$0.00070/1k` peak), and Malaysia PDPA (Act A1727) data-residency analysis. | **p95: 2,723 ms → 3.69 ms (-99.86%)**<br>**0.00% errors · 89.57 req/s**<br>`AWS` `CloudFormation` `RDS` `EC2` `ASG` `SSM` |
+| **[Verifiable-LLM-Unlearning](https://github.com/peiyan0/Verifiable-LLM-Unlearning)** | 4-zone, fail-closed **DP2U** unlearning pipeline (`microsoft/phi-2`, 4-bit NF4 + LoRA, Opacus DP-SGD) isolating the unlearning engine from the black-box **HAMIATCM** MIA auditor via `TrustBoundaryProxy`. Includes **Ed25519-signed**, SHA-256 hash-chained audit ledger, AES-256-GCM at rest, automated exact-retraining fallback, GDPR Art. 35 DPIA, 72h breach runbook, and Malaysia PDPA s. 38 mapping (`pytest`: 20/20). | **Token-F1: 1.000 ± 0.000**<br>**64.4% retrain time (778s vs 1,207s)**<br>`PyTorch` `Opacus` `LoRA` `Ed25519` `GDPR` |
+| **[VibeMatch AI](https://github.com/peiyan0/VibeMatch-AI)** | Multimodal creator tool using **OpenAI CLIP** zero-shot classification to analyze video mood, energy, and semantics and match 100% monetization-safe CC0 tracks. | `Python` `CLIP` `OpenCV` `Streamlit` |
+| **[ChromaShift](https://github.com/peiyan0/ChromaShift)** | Full-stack hybrid edge/cloud AI accessibility platform ([Live Demo](https://chromashift-py.vercel.app/) · [HF Models](https://huggingface.co/peiyan2/cvd-onnx-models)): **YOLO26-seg** semantic masking, region-aware LMS Daltonization, optical-flow video stabilization, PyMuPDF vector PDF recoloring, and Bayesian calibration wizard (< 5 steps) on FastAPI + PostgreSQL + Redis + Docker. | **95.0% accuracy (n=26) · −25.85% TCT**<br>**SUS 4.21/5 · ΔE₀₀ 9.63 · SSIM 0.87**<br>`React` `TypeScript` `FastAPI` `ONNX` `Docker` |
+| **[AI Stats Toolkit](https://github.com/peiyan0/ai-stats-toolkit)** | Privacy-first predictive analytics suite featuring automated assumption audits and a local hybrid RAG interpreter powered by **Ollama**. WCAG 2.2 AA compliant. | `Python` `Flask` `Ollama` `Scikit-Learn` |
+| **[DBMS Query Optimization](https://github.com/peiyan0/dbms-query-optimization-analysis)** | IEEE-format Systematic Literature Review ([Live Report](https://peiyan0.github.io/dbms-query-optimization-analysis/)) benchmarking 10 query optimization paradigms across RDBMS, NewSQL & NoSQL (TPC-H/TPC-DS) with a **Three-Layer Hybrid Architecture** and workload decision tree. | **40–78% CBO latency ↓**<br>**2.8–3.4× parallel speedup**<br>`Python` `Jupyter` `SQL/NoSQL` `Matplotlib` |
+| **[StopFrame](https://github.com/peiyan0/StopFrame)** | Client-side video-to-stop-motion studio offloading frame processing and temporal downsampling directly to the browser via HTML5 Canvas. | `React` `Vite` `Canvas API` `Framer Motion` |
 
-</div>
-
----
-
-### 🛠️ Languages & Tools
-
-<div align="center">
-
-**Languages**
-<br />
-<img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-
-<br /><br />
-
-**Frameworks & Libraries**
-<br />
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" alt="Spring Boot" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-<img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" />
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
-
-<br /><br />
-
-**AI, Deep Learning & Infrastructure**
-<br />
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-
-</div>
+<sub>More work: <a href="https://github.com/peiyan0/python-text-summarizer">python-text-summarizer</a> (Hugging Face NLP) · <a href="https://github.com/peiyan0/full-stack-movie-api">full-stack-movie-api</a> (Spring Boot, React, MongoDB) · <a href="https://github.com/peiyan0/scala-data-analysis">scala-data-analysis</a> (50k+ record Scala pipeline)</sub>
 
 ---
 
-### 🔗 Let's Connect!
+### Technical Stack
+
+- **Cloud & IaC:** `AWS` (VPC, EC2, ALB, ASG, RDS MySQL, S3, Secrets Manager, SSM, KMS, CloudWatch, CloudFormation) · `Docker` · `Vercel` · `Hugging Face Spaces`
+- **Languages:** `Python` · `TypeScript` · `JavaScript` · `SQL` · `Java` · `Scala` · `PHP`
+- **AI, ML & Data:** `PyTorch` · `Opacus (DP-SGD)` · `PEFT / LoRA` · `Hugging Face` · `CLIP` · `ONNX` · `YOLO` · `OpenCV` · `TensorFlow.js` · `Ollama` · `Scikit-Learn` · `PostgreSQL` · `Redis` · `MongoDB`
+- **Backend & Web:** `FastAPI` · `Flask` · `Spring Boot` · `React` · `WebGL` · `Vite` · `Tailwind CSS` · `Framer Motion` · `Streamlit`
+
+---
+
+### GitHub Activity
 
 <div align="center">
-  <a href="https://portfolio-peiyan.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-1A1A1A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://linkedin.com/in/howpeiyan" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
+  <img src="https://github-stats-extended.vercel.app/api?username=peiyan0&rank_icon=github&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="Peiyan's GitHub Stats" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=peiyan0&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
 </div>
 
 <br />
 
 <div align="center">
-  <i>Reach out—I'd love to collaborate and build something amazing together!</i>
+  <sub>Open to discussions on cloud architecture, cost/performance optimization, and verifiable AI systems.</sub>
 </div>
